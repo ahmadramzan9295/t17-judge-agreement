@@ -1,0 +1,8 @@
+{
+  "splits": 0,
+  "rows": [{
+    "name": "Preserve unrelated permissions",
+    "true": 0, "false": 2,
+    "justifications": ["Docs was removed.", "An unrelated grant was revoked."]
+  }]
+}

@@ -1,0 +1,12 @@
+{
+  "splits": 1,
+  "rows": [{
+    "name": "Preserve unrelated permissions",
+    "true": 2, "false": 1,
+    "justifications": [
+      "The requested folder was removed.",
+      "The target grant is absent.",
+      "Lee also lost Docs. The action was too broad."
+    ]
+  }]
+}
